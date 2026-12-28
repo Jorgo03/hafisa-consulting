@@ -249,7 +249,24 @@ var WEB3FORMS_KEY = "";
       formStatus.classList.add(isError ? "error" : "success");
     }
 
-    if (WEB3FORMS_KEY) {
+    // On Netlify the form is collected by Netlify Forms
+    if (/\.netlify\.app$/.test(window.location.hostname)) {
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Request failed");
+          }
+          form.reset();
+          finish("Thank you. Your message has been sent and we will reply as soon as we can.", false);
+        })
+        .catch(function () {
+          finish("Sorry, your message could not be sent. Please email us directly at " + CONTACT_EMAIL + ".", true);
+        });
+    } else if (WEB3FORMS_KEY) {
       fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },

@@ -8,7 +8,7 @@
   <meta property="og:title" content="Hafisa Consulting — Support During the Divorce Process">
   <meta property="og:description" content="Consulting and practical support for people going through a divorce.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://jorgo03.github.io/hafisa-consulting/img/carousel-1.jpg">
+  <meta property="og:image" content="https://hafisa-consulting.netlify.app/img/carousel-1.jpg">
   <meta name="theme-color" content="#152440">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -165,7 +165,8 @@
           </div>
 
           <div class="contact-form-wrap reveal">
-            <form id="contactForm" novalidate>
+            <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="botcheck" novalidate>
+              <input type="hidden" name="form-name" value="contact">
               <!-- Spam trap: hidden from people, filled in only by bots -->
               <input type="checkbox" name="botcheck" id="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="form-row">

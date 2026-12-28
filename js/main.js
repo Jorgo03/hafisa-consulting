@@ -6,14 +6,13 @@
   var button = document.getElementById("submitButton");
   var status = document.getElementById("formStatus");
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  // The template's header turns white once the page is scrolled
+  var nav = document.getElementById("mainNav");
+  function shrink() { nav.classList.toggle("navbar-shrink", window.scrollY > 0); }
+  shrink();
+  document.addEventListener("scroll", shrink, { passive: true });
 
-  // Choosing a question fills in the topic of the message
-  document.querySelectorAll("[data-topic]").forEach(function (link) {
-    link.addEventListener("click", function () {
-      document.getElementById("subject").value = link.dataset.topic;
-    });
-  });
+  document.getElementById("year").textContent = new Date().getFullYear();
 
   function show(text, isError) {
     status.textContent = text;

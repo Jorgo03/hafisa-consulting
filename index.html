@@ -8,112 +8,117 @@
   <meta property="og:title" content="Hafisa Consulting | Help through a divorce">
   <meta property="og:description" content="Practical help and support for people going through a divorce.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#1e4a3b">
+  <meta name="theme-color" content="#2f5d62">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Merriweather+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/template.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
+<body id="page-top">
+  <nav class="navbar navbar-light fixed-top py-3" id="mainNav">
+    <div class="container px-4 px-lg-5">
+      <a class="navbar-brand" href="#page-top">Hafisa Consulting</a>
+      <ul class="navbar-nav">
+        <li><a class="nav-link" href="#services">What we do</a></li>
+        <li><a class="nav-link" href="#questions">Questions</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-  <header class="top wrap">
-    <a class="name" href="#main">Hafisa Consulting</a>
-    <nav aria-label="Main">
-      <a href="#help">What we do</a>
-      <a href="#questions">Common questions</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="masthead">
+    <div class="container px-4 px-lg-5 h-100">
+      <div class="row h-100 align-items-center justify-content-center text-center">
+        <div class="col-lg-8">
+          <h1 class="text-white font-weight-bold">A calmer way through divorce</h1>
+          <hr class="divider divider-light">
+          <p class="text-white mb-5">We help you understand what happens next, get your papers in order and prepare for your lawyer.</p>
+          <a class="btn btn-light btn-xl" href="#contact">Write to us</a>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main id="main">
-    <section class="intro wrap">
-      <div>
-        <h1>Going through a divorce is a lot to hold at once.</h1>
-        <p class="lead">We help you sort out what happens next, what to prepare, and what to ask your lawyer.</p>
-        <p><a class="button" href="#contact">Write to us</a></p>
-      </div>
-      <div class="asks">
-        <h2>Where would you like to start?</h2>
-        <ul>
-          <li><a href="#contact" data-topic="The steps and how long they take">What are the steps, and how long do they take?</a></li>
-          <li><a href="#contact" data-topic="Documents to gather">Which documents should I gather?</a></li>
-          <li><a href="#contact" data-topic="Arrangements for the children">How do we talk about arrangements for the children?</a></li>
-          <li><a href="#contact" data-topic="Money and property">What should I think through about money and the home?</a></li>
-          <li><a href="#contact" data-topic="Preparing to meet a lawyer">How do I get ready to meet a lawyer?</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="band" id="help">
-      <div class="wrap cols">
-        <h2>What we do</h2>
-        <dl>
-          <dt>Explain the process</dt>
-          <dd>We go through the stages in ordinary language, so you know where you are and what usually comes after.</dd>
-          <dt>Organise your paperwork</dt>
-          <dd>We help you list what is needed and put it in order before your appointments.</dd>
-          <dt>Support your decisions</dt>
-          <dd>You get a private space to think things through when the stress makes that hard.</dd>
-        </dl>
-      </div>
-      <div class="wrap cols">
-        <span></span>
-        <p class="note">We are consultants, not a law firm. We do not give legal advice. For legal questions, speak with a qualified lawyer.</p>
-      </div>
-    </section>
-
-    <section class="wrap cols pad" id="questions">
-      <h2>Common questions</h2>
-      <div>
-        <details>
-          <summary>Are you lawyers?</summary>
-          <p>No. We help you understand the process and prepare. A lawyer advises you on your legal rights and represents you.</p>
-        </details>
-        <details>
-          <summary>Do I need to have decided to divorce?</summary>
-          <p>No. You can write to us while you are still thinking about it and want to know what it would involve.</p>
-        </details>
-        <details>
-          <summary>What should I have with me the first time?</summary>
-          <p>Nothing is required. If you already have them, your marriage certificate and a list of your main accounts and property are a useful start.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="band" id="contact">
-      <div class="wrap cols">
-        <div>
-          <h2>Write to us</h2>
-          <p>A few lines are enough. Tell us how to reach you.</p>
-          <p><a href="mailto:info@hafisaconsulting.com">info@hafisaconsulting.com</a><br>Monday to Friday, 9:00 AM to 6:00 PM</p>
-          <p class="quiet">Office address and phone number will be added here.</p>
+  <main>
+    <section class="page-section bg-primary">
+      <div class="container px-4 px-lg-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2 class="text-white mt-0">You don't have to sort it all out today</h2>
+            <hr class="divider divider-light">
+            <p class="text-white mb-0">Start with the question that is on your mind. You can write to us while you are still thinking it over.</p>
+          </div>
         </div>
-        <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="botcheck" novalidate>
-          <input type="hidden" name="form-name" value="contact">
-          <input type="checkbox" name="botcheck" id="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <label for="name">Your name</label>
-          <input type="text" id="name" name="name" autocomplete="name" required>
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" autocomplete="email" required>
-          <label for="phone">Phone (optional)</label>
-          <input type="tel" id="phone" name="phone" autocomplete="tel">
-          <label for="subject">Topic (optional)</label>
-          <input type="text" id="subject" name="subject">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
-          <p class="quiet">We use your details only to reply. Please leave sensitive legal or personal details out of this first message.</p>
-          <button type="submit" class="button" id="submitButton">Send message</button>
-          <p id="formStatus" role="status"></p>
-        </form>
+      </div>
+    </section>
+
+    <section class="page-section" id="services">
+      <div class="container px-4 px-lg-5">
+        <h2 class="text-center mt-0">What we do</h2>
+        <hr class="divider">
+        <div class="row gx-lg-5 text-center">
+          <div class="col-md-4 mt-4"><h3 class="h4">Explain the process</h3><p class="text-muted">We go through the stages in ordinary language, so you know where you are and what usually comes after.</p></div>
+          <div class="col-md-4 mt-4"><h3 class="h4">Organise your paperwork</h3><p class="text-muted">We help you list what is needed and put it in order before your appointments.</p></div>
+          <div class="col-md-4 mt-4"><h3 class="h4">Support your decisions</h3><p class="text-muted">You get a private space to think things through when the stress makes that hard.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section bg-dark text-white text-center">
+      <div class="container px-4 px-lg-5">
+        <h2 class="mb-3">We are consultants, not a law firm</h2>
+        <p class="mb-0">We do not give legal advice. For legal questions, speak with a qualified lawyer.</p>
+      </div>
+    </section>
+
+    <section class="page-section" id="questions">
+      <div class="container px-4 px-lg-5">
+        <h2 class="text-center mt-0">Common questions</h2>
+        <hr class="divider">
+        <div class="faq">
+          <details><summary>Are you lawyers?</summary><p>No. We help you understand the process and prepare. A lawyer advises you on your legal rights and represents you.</p></details>
+          <details><summary>Do I need to have decided to divorce?</summary><p>No. You can write to us while you are still thinking about it and want to know what it would involve.</p></details>
+          <details><summary>What should I have with me the first time?</summary><p>Nothing is required. If you already have them, your marriage certificate and a list of your main accounts and property are a useful start.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section bg-light" id="contact">
+      <div class="container px-4 px-lg-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <div class="text-center">
+              <h2 class="mt-0">Write to us</h2>
+              <hr class="divider">
+              <p class="text-muted mb-4">A few lines are enough. Tell us how to reach you.</p>
+            </div>
+          <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="botcheck" novalidate>
+            <input type="hidden" name="form-name" value="contact">
+            <input type="checkbox" name="botcheck" id="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-floating mb-3"><input class="form-control" type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required><label for="name">Your name</label></div>
+            <div class="form-floating mb-3"><input class="form-control" type="email" id="email" name="email" placeholder="Email address" autocomplete="email" required><label for="email">Email address</label></div>
+            <div class="form-floating mb-3"><input class="form-control" type="tel" id="phone" name="phone" placeholder="Phone (optional)" autocomplete="tel"><label for="phone">Phone (optional)</label></div>
+            <div class="form-floating mb-3"><input class="form-control" type="text" id="subject" name="subject" placeholder="Topic (optional)" ><label for="subject">Topic (optional)</label></div>
+            <div class="form-floating mb-3"><textarea class="form-control" id="message" name="message" placeholder="Message" style="height:10rem" required minlength="10"></textarea><label for="message">Message</label></div>
+            <p class="small text-muted">We use your details only to reply. Please leave sensitive legal or personal details out of this first message.</p>
+            <div class="d-grid"><button type="submit" class="btn btn-primary btn-xl" id="submitButton">Send message</button></div>
+            <p id="formStatus" role="status" class="text-center mt-3"></p>
+          </form>
+            <div class="text-center mt-4">
+              <p class="mb-1"><a href="mailto:info@hafisaconsulting.com">info@hafisaconsulting.com</a></p>
+              <p class="mb-1">Monday to Friday, 9:00 AM to 6:00 PM</p>
+              <p class="small text-muted">Office address and phone number will be added here.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="wrap foot">
-    <p>&copy; <span id="year"></span> Hafisa Consulting</p>
-    <p>Consulting and practical support. Not a law firm.</p>
+  <footer class="py-5 bg-light">
+    <div class="container text-center small text-muted">&copy; <span id="year"></span> Hafisa Consulting</div>
   </footer>
 
   <script src="js/main.js"></script>

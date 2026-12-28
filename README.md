@@ -1,5 +1,7 @@
 # Hafisa Consulting
 
-Static website: plain HTML, CSS and JavaScript. Published with GitHub Pages.
+Static website: plain HTML, CSS and JavaScript.
 
-To receive form messages by email, set `WEB3FORMS_KEY` in `js/main.js`.
+The contact form uses Netlify Forms on netlify.app; elsewhere it opens the visitor email app.
+
+Still needed: office address, phone number, confirmed email address.
